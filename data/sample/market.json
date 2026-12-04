@@ -1,0 +1,382 @@
+{
+ "generatedAt": "2026-11-15",
+ "source": "Fictional sample data (same shape as the CoStar kit output; run `npm run costar` with the kit for real figures)",
+ "demo": {
+  "city": "Houston",
+  "neighborhood": "Greater Heights"
+ },
+ "cities": {
+  "Houston": {
+   "anchor": "Downtown Houston",
+   "residential": {
+    "activeForSale": 720,
+    "medianListPrice": 344902,
+    "medianPricePerSqft": 228,
+    "medianDaysOnMarket": 34,
+    "priceCutSharePct": 35,
+    "medianPriceCutPct": 5.3,
+    "soldLast12m": 922,
+    "medianSoldPrice": null,
+    "medianLastAskOfSold": 377112,
+    "medianDaysToSell": 75,
+    "leasedLast12m": 118,
+    "medianLeasedRent": 2775,
+    "activeForRent": 17,
+    "medianHomeRent": 1741
+   },
+   "neighborhoods": [
+    {
+     "name": "Greater Heights",
+     "activeForSale": 25,
+     "medianListPrice": 434807,
+     "medianPricePerSqft": 100,
+     "medianDaysOnMarket": 32,
+     "priceCutSharePct": 52,
+     "medianPriceCutPct": 4,
+     "soldLast12m": 37,
+     "medianSoldPrice": null,
+     "medianLastAskOfSold": 310400,
+     "medianDaysToSell": 49,
+     "leasedLast12m": 4,
+     "medianLeasedRent": 2517,
+     "activeForRent": 0,
+     "medianHomeRent": null
+    },
+    {
+     "name": "Montrose",
+     "activeForSale": 32,
+     "medianListPrice": 222991,
+     "medianPricePerSqft": 247,
+     "medianDaysOnMarket": 40,
+     "priceCutSharePct": 25,
+     "medianPriceCutPct": 8.3,
+     "soldLast12m": 20,
+     "medianSoldPrice": null,
+     "medianLastAskOfSold": 281045,
+     "medianDaysToSell": 108,
+     "leasedLast12m": 1,
+     "medianLeasedRent": 1323,
+     "activeForRent": 3,
+     "medianHomeRent": 1838
+    },
+    {
+     "name": "Midtown",
+     "activeForSale": 26,
+     "medianListPrice": 481606,
+     "medianPricePerSqft": 117,
+     "medianDaysOnMarket": 15,
+     "priceCutSharePct": 56,
+     "medianPriceCutPct": 3.0,
+     "soldLast12m": 62,
+     "medianSoldPrice": null,
+     "medianLastAskOfSold": 402535,
+     "medianDaysToSell": 70,
+     "leasedLast12m": 3,
+     "medianLeasedRent": 3257,
+     "activeForRent": 0,
+     "medianHomeRent": null
+    },
+    {
+     "name": "Rice Military",
+     "activeForSale": 22,
+     "medianListPrice": 596146,
+     "medianPricePerSqft": 161,
+     "medianDaysOnMarket": 17,
+     "priceCutSharePct": 31,
+     "medianPriceCutPct": 3.3,
+     "soldLast12m": 50,
+     "medianSoldPrice": null,
+     "medianLastAskOfSold": 612538,
+     "medianDaysToSell": 67,
+     "leasedLast12m": 3,
+     "medianLeasedRent": 3392,
+     "activeForRent": 0,
+     "medianHomeRent": null
+    },
+    {
+     "name": "East End",
+     "activeForSale": 24,
+     "medianListPrice": 322469,
+     "medianPricePerSqft": 163,
+     "medianDaysOnMarket": 27,
+     "priceCutSharePct": 62,
+     "medianPriceCutPct": 5.1,
+     "soldLast12m": 11,
+     "medianSoldPrice": null,
+     "medianLastAskOfSold": 816926,
+     "medianDaysToSell": 47,
+     "leasedLast12m": 1,
+     "medianLeasedRent": 1965,
+     "activeForRent": 3,
+     "medianHomeRent": 1556
+    },
+    {
+     "name": "Museum District",
+     "activeForSale": 13,
+     "medianListPrice": 340216,
+     "medianPricePerSqft": 219,
+     "medianDaysOnMarket": 26,
+     "priceCutSharePct": 42,
+     "medianPriceCutPct": 4.2,
+     "soldLast12m": 16,
+     "medianSoldPrice": null,
+     "medianLastAskOfSold": 375431,
+     "medianDaysToSell": 186,
+     "leasedLast12m": 7,
+     "medianLeasedRent": 2646,
+     "activeForRent": 1,
+     "medianHomeRent": 2650
+    }
+   ],
+   "apartments": {
+    "communities": 889,
+    "totalUnits": 281914,
+    "unitsAvailable": 25039,
+    "availabilityPct": 14.8,
+    "medianAskingRent": {
+     "studio": 830,
+     "1bed": 1659,
+     "2bed": 1170,
+     "3bed": 2244
+    },
+    "newCommunitiesSince2020": 108,
+    "topManagers": [
+     {
+      "name": "Sample Property Manager A",
+      "communities": 96
+     },
+     {
+      "name": "Sample Property Manager B",
+      "communities": 48
+     },
+     {
+      "name": "Sample Property Manager C",
+      "communities": 24
+     },
+     {
+      "name": "Sample Property Manager D",
+      "communities": 35
+     },
+     {
+      "name": "Sample Property Manager E",
+      "communities": 35
+     }
+    ]
+   },
+   "commercialSales24m": {
+    "count": 383,
+    "confirmedVolume": 1222545841,
+    "medianPrice": 27678745
+   },
+   "employersNearAnchor": [
+    {
+     "name": "Sample Employer A",
+     "employees": 2659
+    },
+    {
+     "name": "Sample Employer B",
+     "employees": 1581
+    },
+    {
+     "name": "Sample Employer C",
+     "employees": 1376
+    },
+    {
+     "name": "Sample Employer D",
+     "employees": 1005
+    },
+    {
+     "name": "Sample Employer E",
+     "employees": 758
+    },
+    {
+     "name": "Sample Employer F",
+     "employees": 532
+    },
+    {
+     "name": "Sample Employer G",
+     "employees": 744
+    },
+    {
+     "name": "Sample Employer H",
+     "employees": 429
+    }
+   ],
+   "pebbleInventory": {
+    "listings": 34,
+    "forSale": 5,
+    "forRent": 26,
+    "with3DTour": 0
+   }
+  },
+  "Los Angeles": {
+   "anchor": "Downtown LA",
+   "residential": {
+    "activeForSale": 87,
+    "medianListPrice": 1027858,
+    "medianPricePerSqft": 484,
+    "medianDaysOnMarket": 38,
+    "priceCutSharePct": 26,
+    "medianPriceCutPct": 3.4,
+    "soldLast12m": 375,
+    "medianSoldPrice": 934208,
+    "medianLastAskOfSold": 1332340,
+    "medianDaysToSell": 81,
+    "leasedLast12m": 14,
+    "medianLeasedRent": 7003,
+    "activeForRent": 4,
+    "medianHomeRent": 7283
+   },
+   "neighborhoods": [
+    {
+     "name": "Silver Lake",
+     "activeForSale": 10,
+     "medianListPrice": 260721,
+     "medianPricePerSqft": 693,
+     "medianDaysOnMarket": 3,
+     "priceCutSharePct": 0,
+     "medianPriceCutPct": null,
+     "soldLast12m": 1,
+     "medianSoldPrice": 506971,
+     "medianLastAskOfSold": 648504,
+     "medianDaysToSell": 115,
+     "leasedLast12m": 1,
+     "medianLeasedRent": 3280,
+     "activeForRent": 0,
+     "medianHomeRent": null
+    },
+    {
+     "name": "Echo Park",
+     "activeForSale": 6,
+     "medianListPrice": 1937725,
+     "medianPricePerSqft": 1016,
+     "medianDaysOnMarket": 87,
+     "priceCutSharePct": 26,
+     "medianPriceCutPct": 4.6,
+     "soldLast12m": 27,
+     "medianSoldPrice": 1346902,
+     "medianLastAskOfSold": 1406509,
+     "medianDaysToSell": 78,
+     "leasedLast12m": 0,
+     "medianLeasedRent": null,
+     "activeForRent": 0,
+     "medianHomeRent": null
+    },
+    {
+     "name": "Koreatown",
+     "activeForSale": 5,
+     "medianListPrice": 524286,
+     "medianPricePerSqft": 478,
+     "medianDaysOnMarket": 72,
+     "priceCutSharePct": 131,
+     "medianPriceCutPct": 9.6,
+     "soldLast12m": 3,
+     "medianSoldPrice": 1123677,
+     "medianLastAskOfSold": 1115263,
+     "medianDaysToSell": 108,
+     "leasedLast12m": 0,
+     "medianLeasedRent": null,
+     "activeForRent": 0,
+     "medianHomeRent": null
+    },
+    {
+     "name": "Highland Park",
+     "activeForSale": 7,
+     "medianListPrice": 1128788,
+     "medianPricePerSqft": 505,
+     "medianDaysOnMarket": 40,
+     "priceCutSharePct": 18,
+     "medianPriceCutPct": 7.4,
+     "soldLast12m": 4,
+     "medianSoldPrice": 712155,
+     "medianLastAskOfSold": 795208,
+     "medianDaysToSell": 31,
+     "leasedLast12m": 1,
+     "medianLeasedRent": 2446,
+     "activeForRent": 1,
+     "medianHomeRent": 4452
+    }
+   ],
+   "apartments": {
+    "communities": 470,
+    "totalUnits": 100284,
+    "unitsAvailable": 12506,
+    "availabilityPct": 13.6,
+    "medianAskingRent": {
+     "studio": 2741,
+     "1bed": 2780,
+     "2bed": 2204,
+     "3bed": 2649
+    },
+    "newCommunitiesSince2020": 195,
+    "topManagers": [
+     {
+      "name": "Sample Property Manager A",
+      "communities": 55
+     },
+     {
+      "name": "Sample Property Manager B",
+      "communities": 31
+     },
+     {
+      "name": "Sample Property Manager C",
+      "communities": 25
+     },
+     {
+      "name": "Sample Property Manager D",
+      "communities": 15
+     },
+     {
+      "name": "Sample Property Manager E",
+      "communities": 10
+     }
+    ]
+   },
+   "commercialSales24m": {
+    "count": 156,
+    "confirmedVolume": 2711249755,
+    "medianPrice": 6407171
+   },
+   "employersNearAnchor": [
+    {
+     "name": "Sample Employer A",
+     "employees": 1062
+    },
+    {
+     "name": "Sample Employer B",
+     "employees": 213
+    },
+    {
+     "name": "Sample Employer C",
+     "employees": 404
+    },
+    {
+     "name": "Sample Employer D",
+     "employees": 395
+    },
+    {
+     "name": "Sample Employer E",
+     "employees": 135
+    },
+    {
+     "name": "Sample Employer F",
+     "employees": 141
+    },
+    {
+     "name": "Sample Employer G",
+     "employees": 162
+    },
+    {
+     "name": "Sample Employer H",
+     "employees": 129
+    }
+   ],
+   "pebbleInventory": {
+    "listings": 15,
+    "forSale": 8,
+    "forRent": 0,
+    "with3DTour": 0
+   }
+  }
+ }
+}

@@ -24,3 +24,12 @@ __pycache__/
 
 # demo-video tooling (local only)
 video-tools/
+
+# Sponsor data (CoStar / Matterport kits, event license only). The app falls back
+# to data/sample/ when these are missing; see scripts/prepare-data.mjs.
+/data/listings.json
+/data/market.json
+/data/interiors.json
+/data/interiors.lite.json
+/data/exteriors.json
+/public/scans/

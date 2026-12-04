@@ -1,16 +1,41 @@
-# Pebble
+<div align="center">
 
-**"Describe the house. Find your home."**
+# 🪨 Pebble
 
-Pebble is your brokerage's agentic concierge: it **listens to your clients, then briefs your real estate agents.** Clients describe the house they want in their own words and language; licensed agents verify, connect, and close the deal. AI follow-ups rescue stalled deals, and a dashboard shows what's working, where deals stall, and what to do next. Our promise on every screen: **AI suggests, a human verifies.**
+### Describe the house. Find your home.
+
+**An agentic concierge for real estate brokerages.** It listens to clients, then briefs the agents.
+
+Built in 36 hours at **[HackPrinceton Fall 2026](https://www.hackprinceton.com)**, Princeton University, USA
+
+[![Live demo](https://img.shields.io/badge/Live_demo-overstory--pebble.vercel.app-16325A?style=for-the-badge)](https://overstory-pebble.vercel.app)
+![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+
+</div>
+
+<picture><img src="docs/screenshots/demo.png" alt="The live demo: homebuyer app, real estate agent app and brokerage dashboard side by side" width="100%"/></picture>
+
+Clients describe the house they want in their own words and their own language; licensed real estate agents verify, connect and close the deal. AI follow-ups rescue stalled deals, and a dashboard shows the brokerage what's working, where deals stall and what to do next. The promise on every screen: **AI suggests, a human verifies.**
 
 _Others built AI search. We built everything after it, and gave it to the brokerage._
 
-Built for HackPrinceton 2026, Business & Enterprise track.
-
-**Live demo:** https://overstory-pebble.vercel.app
-
 ---
+
+## Contents
+
+[HackPrinceton](#hackprinceton-fall-2026) · [The problem](#the-problem) · [The solution](#the-solution-one-journey) · [Who it's for](#who-its-for) · [Tracks](#tracks) · [AI](#ai-gemini-api) · [Data](#costar-data) · [Run it](#run-it) · [Architecture](#architecture) · [Roadmap](#roadmap) · [Team](#team)
+
+## HackPrinceton Fall 2026
+
+[HackPrinceton](https://www.hackprinceton.com) is Princeton University's student-run hackathon, held every fall and spring. The Fall 2026 edition ran **November 13 to 15, 2026**: 36 hours, in person on Princeton's campus, with students from universities across the United States and abroad and more than $15K in prizes. Pebble was entered in:
+
+- **Business & Enterprise** (main track)
+- **Inside and Out: AI for the Built World**, the CoStar Group challenge, which gave teams CoStar listing and market data, Matterport 3D scans and Vexcel aerial imagery
+- **Best Practical AI Innovation** (Amazon), **Forward Deployed Challenge** (Peri) and **Best Use of Gemini API** (MLH)
+
+During the weekend we walked CoStar's team through the product. A question from one of their UI/UX designers ("how are you connecting the customer to the business owner?") reshaped the last stretch of the build around the hand-off from client to agent to owner. The write-up for each track is in [Tracks](#tracks).
 
 ## The problem
 
@@ -126,7 +151,7 @@ Every AI step has an on-device fallback, so a live demo keeps working if the net
 
 ## CoStar data
 
-Listings and market numbers come from the CoStar data kit (Houston + Los Angeles). The demo focuses on **Greater Heights, Houston**; commute times are to Downtown Houston (Downtown LA for LA).
+In the live demo, listings and market numbers come from the CoStar data kit (Houston + Los Angeles). This repository ships a fictional sample instead (see [Run it](#run-it)). The demo focuses on **Greater Heights, Houston**; commute times are to Downtown Houston (Downtown LA for LA).
 
 ```bash
 # COSTAR_DUMP_PATH in .env.local points at the kit (…/costar-hackathon-kit)
@@ -196,11 +221,17 @@ The key stays on the server; every call goes through `/api/vexcel/*` (`lib/vexce
 
 ## Run it
 
+You need Node.js 22 or newer and a free [Gemini API key](https://aistudio.google.com/apikey).
+
 ```bash
+git clone https://github.com/gecapistrano/pebble.git
+cd pebble
 npm install
 cp .env.example .env.local   # paste your key after GEMINI_API_KEY=
 npm run dev                  # http://localhost:3000
 ```
+
+> **About the data.** The CoStar listings, market figures and Matterport scans were provided to HackPrinceton teams under the event's terms, so they are not in this repository. Without them the app runs on a **fictional sample** (`data/sample/`, copied in automatically by `scripts/prepare-data.mjs`). The [live demo](https://overstory-pebble.vercel.app) runs on the real data. If you have the kits, `npm run costar`, `npm run scan` and `npm run exteriors` rebuild the real files.
 
 The home page shows whether Gemini is connected. To deploy, use any Node host that runs Next.js (for example Vercel) and set `GEMINI_API_KEY` in its environment variables. Voice is recorded in the browser and transcribed by Gemini in whatever language was spoken; the Web Speech API (best in Chrome) shows live captions and is the fallback. Without a microphone, type instead or tap "Try an example".
 
@@ -258,3 +289,13 @@ Stack: Next.js 15 (App Router) + React 19 + TypeScript + Tailwind, Gemini API (s
 - Long-term preference memory across sessions, with the client's consent
 - More languages; agent messages delivered in the client's language
 - Scheduling, e-signature hand-off, and commission tracking in the dashboard
+
+## Team
+
+Built at HackPrinceton Fall 2026 by:
+
+- **Gem Erien A. Capistrano** ([@gecapistrano](https://github.com/gecapistrano)): lead developer
+- **Ethan Toper** ([@EthanBToper](https://github.com/EthanBToper))
+- **Zhala Ismayilzada**
+
+The demo voiceover script is in [`docs/demo-voiceover.md`](docs/demo-voiceover.md).
